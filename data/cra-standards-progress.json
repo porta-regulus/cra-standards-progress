@@ -1,19 +1,24 @@
 {
   "name": "CRA Standards Progress: the ETSI EN 304 vertical series under standardisation request M/606",
-  "description": "Per-deliverable status of the ETSI EN 304 6xx vertical Cyber Resilience Act standards, mapped to every Annex III and Annex IV point, with the ETSI work item reference, the work programme status, the approval-procedure date, the permanent published PDF and the public draft repository. Records the Official Journal citation state for each deliverable, which is what decides presumption of conformity under Article 27.",
+  "description": "Per-deliverable status of the ETSI EN 304 6xx vertical Cyber Resilience Act standards, mapped to every Annex III and Annex IV point, with the ETSI work item reference, the work programme status, the dates the approval enquiry opened and closed, the permanent published PDF and the public draft repository. Records the Official Journal citation state for each deliverable, which is what decides presumption of conformity under Article 27.",
   "url": "https://cvdportal.com/research/cra-standards-progress",
   "publisher": "CVD Portal, Porta Regulus B.V.",
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-  "lastVerified": "2026-09-01",
-  "citation": "CVD Portal, \"CRA Standards Progress: the ETSI EN 304 vertical series under standardisation request M/606\", 2026-09-01. https://cvdportal.com/research/cra-standards-progress (CC BY 4.0)",
+  "lastVerified": "2026-12-20",
+  "citation": "CVD Portal, \"CRA Standards Progress: the ETSI EN 304 vertical series under standardisation request M/606\", 2026-12-20. https://cvdportal.com/research/cra-standards-progress (CC BY 4.0)",
   "methodology": {
     "kind": "Curated compilation of public primary sources. Not a measurement study.",
     "sources": [
       {
         "label": "ETSI Work Programme work item detail reports",
         "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=",
-        "use": "Version, cover date, work item reference, approval status and the Official Journal field. Read one work item per deliverable, because the work item ids are not sequential by deliverable number."
+        "use": "Version, cover date, work item reference, current status and the Official Journal field. Read one work item per deliverable, because the work item ids are not sequential by deliverable number."
+      },
+      {
+        "label": "ETSI Work Programme work item schedules",
+        "url": "https://portal.etsi.org/webapp/workProgram/Report_Schedule.asp?WKI_ID=",
+        "use": "The achieved dates of \"Deliverable approval procedure initiated\" and \"Closing of approval procedure\". Target dates on the schedule are plans, so this dataset does not carry them."
       },
       {
         "label": "ETSI publication directory for the 304 600 to 304 699 block",
@@ -36,34 +41,47 @@
         "use": "Which committee holds each Annex III and Annex IV point outside the ETSI series."
       },
       {
+        "label": "CEN and CENELEC project records",
+        "url": "https://standards.cencenelec.eu",
+        "use": "Status and latest stage date of the 15 CEN and CENELEC vertical drafts, read 2026-12-22. Each row links to its own record."
+      },
+      {
         "label": "Regulation (EU) 2024/2847",
         "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2847#art_27",
         "use": "Article 27 attaches presumption of conformity to a reference published in the Official Journal, which is the field this dataset records per deliverable."
       }
     ],
-    "resolutionNote": "Two ETSI surfaces describe the same batch at different resolutions and both are correct. The press release states that 17 final drafts are under Public Enquiry. The work programme records a finer per-deliverable status. This dataset carries the per-deliverable status, because a reader checking one product needs the row rather than the aggregate.",
+    "resolutionNote": "The press release states that 17 final drafts entered Public Enquiry. The work item report shows only the latest status line, so the dates the approval enquiry opened and closed come from each work item schedule. This dataset carries the per-deliverable status, because a reader checking one product needs the row rather than the aggregate.",
     "harmonisedStandardFlagNote": "Every one of these ETSI work items carries a field labelled Harmonised Standard reading Yes. That field marks a candidate for harmonisation under M/606 and is not a citation. The separate Official Journal field is what records a citation, and it was empty on all 18 deliverables when checked.",
     "copyrightNote": "This dataset carries metadata about the standards and reproduces no clause text. The standards are ETSI copyright. The CC BY 4.0 licence covers this compilation and its annotations.",
     "limitations": [
       "A stage reflects what a public source showed on the verification date. A deliverable may be further along inside ETSI than any public source can show.",
       "A deliverable with no publicly downloadable draft is recorded as a work item with no version, rather than given an inferred stage.",
+      "The CEN and CENELEC work programme shows Under Drafting or Under Approval only. Under Approval covers the public enquiry and the formal vote, so this dataset does not say which of the two a draft is in.",
       "Work item status strings are ETSI's own workflow vocabulary and are reproduced rather than paraphrased."
     ]
   },
   "summary": {
     "deliverables": 18,
     "withPublishedDraft": 17,
-    "inApprovalProcedure": 10,
+    "inApprovalProcedure": 17,
     "citedInOfficialJournal": 0,
     "conferringPresumptionOfConformity": 0,
     "byStage": {
-      "approval-procedure": 10,
-      "enquiry-draft": 2,
-      "final-draft": 5,
+      "enquiry-closed": 17,
       "work-item": 1
     },
     "annexPointsOutsideEtsi": 9,
-    "approvalProcedureCloses": "Between mid-September and mid-November 2026, depending on the vertical"
+    "approvalEnquiryClosed": 17,
+    "approvalProcedureCloses": "Enquiry closed for 17 deliverables between 2026-09-15 and 2026-11-05. The formal vote comes next.",
+    "cenCenelecDrafts": {
+      "verified": "2026-12-22",
+      "total": 15,
+      "drafting": 7,
+      "approval": 8,
+      "published": 0,
+      "citedInOfficialJournal": 0
+    }
   },
   "deliverables": [
     {
@@ -74,12 +92,14 @@
       "mandateItem": 17,
       "annexRef": "Annex III, Class I, point 2",
       "annexCategory": "Standalone and embedded browsers",
-      "stage": "approval-procedure",
-      "stageLabel": "Approval procedure initiated",
+      "stage": "enquiry-closed",
+      "stageLabel": "Enquiry closed, before formal vote",
       "version": "V1.0.0",
       "versionDate": "2026-08-13",
-      "workProgrammeStatus": "Deliverable approval procedure initiated",
+      "workProgrammeStatus": "Draft Review after PE",
+      "workProgrammeVersion": "V1.0.0",
       "approvalInitiated": "2026-08-13",
+      "approvalClosed": "2026-11-05",
       "workItemRef": "DEN/CYBER-EUS-006",
       "workItemUrl": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74408",
       "publishedPdfUrl": "https://www.etsi.org/deliver/etsi_en/304600_304699/304617/01.00.00_20/en_304617v010000ev.pdf",
@@ -97,12 +117,14 @@
       "mandateItem": 18,
       "annexRef": "Annex III, Class I, point 3",
       "annexCategory": "Password managers",
-      "stage": "enquiry-draft",
-      "stageLabel": "Enquiry draft",
+      "stage": "enquiry-closed",
+      "stageLabel": "Enquiry closed, before formal vote",
       "version": "V0.2.2",
       "versionDate": "2026-06-22",
-      "workProgrammeStatus": "EC assessment before EV received",
-      "approvalInitiated": null,
+      "workProgrammeStatus": "EC assessment before WNV requested",
+      "workProgrammeVersion": "V1.0.1",
+      "approvalInitiated": "2026-06-22",
+      "approvalClosed": "2026-09-21",
       "workItemRef": "DEN/CYBER-EUS-007",
       "workItemUrl": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74410",
       "publishedPdfUrl": "https://www.etsi.org/deliver/etsi_en/304600_304699/304618/00.02.02_20/en_304618v000202ev.pdf",
@@ -120,12 +142,14 @@
       "mandateItem": 19,
       "annexRef": "Annex III, Class I, point 4",
       "annexCategory": "Software that searches for, removes, or quarantines malicious software",
-      "stage": "approval-procedure",
-      "stageLabel": "Approval procedure initiated",
+      "stage": "enquiry-closed",
+      "stageLabel": "Enquiry closed, before formal vote",
       "version": "V1.0.0",
       "versionDate": "2026-07-20",
-      "workProgrammeStatus": "Deliverable approval procedure initiated",
+      "workProgrammeStatus": "Draft Review after PE",
+      "workProgrammeVersion": "V1.0.5",
       "approvalInitiated": "2026-07-20",
+      "approvalClosed": "2026-10-12",
       "workItemRef": "DEN/CYBER-EUS-0018",
       "workItemUrl": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74411",
       "publishedPdfUrl": "https://www.etsi.org/deliver/etsi_en/304600_304699/304619/01.00.00_20/en_304619v010000ev.pdf",
@@ -143,12 +167,14 @@
       "mandateItem": 20,
       "annexRef": "Annex III, Class I, point 5",
       "annexCategory": "Products with digital elements with the function of virtual private network (VPN)",
-      "stage": "approval-procedure",
-      "stageLabel": "Approval procedure initiated",
+      "stage": "enquiry-closed",
+      "stageLabel": "Enquiry closed, before formal vote",
       "version": "V1.0.0",
       "versionDate": "2026-08-13",
-      "workProgrammeStatus": "Deliverable approval procedure initiated",
+      "workProgrammeStatus": "Draft Review after PE",
+      "workProgrammeVersion": "V1.0.0",
       "approvalInitiated": "2026-08-13",
+      "approvalClosed": "2026-11-05",
       "workItemRef": "DEN/CYBER-EUS-005",
       "workItemUrl": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74409",
       "publishedPdfUrl": "https://www.etsi.org/deliver/etsi_en/304600_304699/304620/01.00.00_20/en_304620v010000ev.pdf",
@@ -171,12 +197,14 @@
       "mandateItem": 21,
       "annexRef": "Annex III, Class I, point 6",
       "annexCategory": "Network management systems",
-      "stage": "approval-procedure",
-      "stageLabel": "Approval procedure initiated",
+      "stage": "enquiry-closed",
+      "stageLabel": "Enquiry closed, before formal vote",
       "version": "V1.0.5",
       "versionDate": "2026-08-13",
-      "workProgrammeStatus": "Deliverable approval procedure initiated",
+      "workProgrammeStatus": "Draft Review after PE",
+      "workProgrammeVersion": "V1.0.11",
       "approvalInitiated": "2026-08-13",
+      "approvalClosed": "2026-11-05",
       "workItemRef": "DEN/CYBER-EUS-009",
       "workItemUrl": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74412",
       "publishedPdfUrl": "https://www.etsi.org/deliver/etsi_en/304600_304699/304621/01.00.05_20/en_304621v010005ev.pdf",
@@ -199,12 +227,14 @@
       "mandateItem": 22,
       "annexRef": "Annex III, Class I, point 7",
       "annexCategory": "Security information and event management (SIEM) systems",
-      "stage": "approval-procedure",
-      "stageLabel": "Approval procedure initiated",
+      "stage": "enquiry-closed",
+      "stageLabel": "Enquiry closed, before formal vote",
       "version": "V1.0.0",
       "versionDate": "2026-08-13",
-      "workProgrammeStatus": "Deliverable approval procedure initiated",
+      "workProgrammeStatus": "Draft Review after PE",
+      "workProgrammeVersion": "V1.0.1",
       "approvalInitiated": "2026-08-13",
+      "approvalClosed": "2026-11-05",
       "workItemRef": "DEN/CYBER-EUS-0010",
       "workItemUrl": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74413",
       "publishedPdfUrl": "https://www.etsi.org/deliver/etsi_en/304600_304699/304622/01.00.00_20/en_304622v010000ev.pdf",
@@ -227,12 +257,14 @@
       "mandateItem": 23,
       "annexRef": "Annex III, Class I, point 8",
       "annexCategory": "Boot managers",
-      "stage": "enquiry-draft",
-      "stageLabel": "Enquiry draft",
+      "stage": "enquiry-closed",
+      "stageLabel": "Enquiry closed, before formal vote",
       "version": "V0.1.3",
       "versionDate": "2026-06-17",
-      "workProgrammeStatus": "EC assessment before EV received",
-      "approvalInitiated": null,
+      "workProgrammeStatus": "EC assessment before WNV received",
+      "workProgrammeVersion": "V1.0.0",
+      "approvalInitiated": "2026-06-17",
+      "approvalClosed": "2026-09-15",
       "workItemRef": "DEN/CYBER-EUS-008",
       "workItemUrl": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74414",
       "publishedPdfUrl": "https://www.etsi.org/deliver/etsi_en/304600_304699/304623/00.01.03_20/en_304623v000103ev.pdf",
@@ -250,12 +282,14 @@
       "mandateItem": 24,
       "annexRef": "Annex III, Class I, point 9",
       "annexCategory": "Public key infrastructure and digital certificate issuance software",
-      "stage": "final-draft",
-      "stageLabel": "Final draft",
+      "stage": "enquiry-closed",
+      "stageLabel": "Enquiry closed, before formal vote",
       "version": "V1.0.0",
       "versionDate": "2026-08-06",
-      "workProgrammeStatus": "EC assessment before EV requested",
-      "approvalInitiated": null,
+      "workProgrammeStatus": "Draft Review after PE",
+      "workProgrammeVersion": "V1.0.0",
+      "approvalInitiated": "2026-08-06",
+      "approvalClosed": "2026-10-29",
       "workItemRef": "DEN/CYBER-EUS-0015",
       "workItemUrl": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74837",
       "publishedPdfUrl": "https://www.etsi.org/deliver/etsi_en/304600_304699/304624/01.00.00_20/en_304624v010000ev.pdf",
@@ -273,12 +307,14 @@
       "mandateItem": 25,
       "annexRef": "Annex III, Class I, point 10",
       "annexCategory": "Physical and virtual network interfaces",
-      "stage": "approval-procedure",
-      "stageLabel": "Approval procedure initiated",
+      "stage": "enquiry-closed",
+      "stageLabel": "Enquiry closed, before formal vote",
       "version": "V1.0.0",
       "versionDate": "2026-08-10",
-      "workProgrammeStatus": "Deliverable approval procedure initiated",
+      "workProgrammeStatus": "Draft Review after PE",
+      "workProgrammeVersion": "V1.0.6",
       "approvalInitiated": "2026-08-10",
+      "approvalClosed": "2026-11-02",
       "workItemRef": "DEN/CYBER-EUS-0017",
       "workItemUrl": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74860",
       "publishedPdfUrl": "https://www.etsi.org/deliver/etsi_en/304600_304699/304625/01.00.00_20/en_304625v010000ev.pdf",
@@ -301,12 +337,14 @@
       "mandateItem": 26,
       "annexRef": "Annex III, Class I, point 11",
       "annexCategory": "Operating systems",
-      "stage": "approval-procedure",
-      "stageLabel": "Approval procedure initiated",
+      "stage": "enquiry-closed",
+      "stageLabel": "Enquiry closed, before formal vote",
       "version": "V1.0.1",
       "versionDate": "2026-08-13",
-      "workProgrammeStatus": "Deliverable approval procedure initiated",
+      "workProgrammeStatus": "Draft Review after PE",
+      "workProgrammeVersion": "V1.0.2",
       "approvalInitiated": "2026-08-13",
+      "approvalClosed": "2026-11-05",
       "workItemRef": "DEN/CYBER-EUS-0012",
       "workItemUrl": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74415",
       "publishedPdfUrl": "https://www.etsi.org/deliver/etsi_en/304600_304699/304626/01.00.01_20/en_304626v010001ev.pdf",
@@ -324,12 +362,14 @@
       "mandateItem": 27,
       "annexRef": "Annex III, Class I, point 12",
       "annexCategory": "Routers, modems intended for the connection to the internet, and switches",
-      "stage": "final-draft",
-      "stageLabel": "Final draft",
+      "stage": "enquiry-closed",
+      "stageLabel": "Enquiry closed, before formal vote",
       "version": "V1.0.1",
       "versionDate": "2026-07-09",
-      "workProgrammeStatus": "EC assessment before EV received",
-      "approvalInitiated": null,
+      "workProgrammeStatus": "EC assessment before WNV requested",
+      "workProgrammeVersion": "V1.0.2",
+      "approvalInitiated": "2026-07-09",
+      "approvalClosed": "2026-09-30",
       "workItemRef": "DEN/CYBER-EUS-0013",
       "workItemUrl": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74416",
       "publishedPdfUrl": "https://www.etsi.org/deliver/etsi_en/304600_304699/304627/01.00.01_20/en_304627v010001ev.pdf",
@@ -352,12 +392,14 @@
       "mandateItem": 31,
       "annexRef": "Annex III, Class I, point 16",
       "annexCategory": "Smart home general purpose virtual assistants",
-      "stage": "approval-procedure",
-      "stageLabel": "Approval procedure initiated",
+      "stage": "enquiry-closed",
+      "stageLabel": "Enquiry closed, before formal vote",
       "version": "V1.0.0",
       "versionDate": "2026-07-20",
-      "workProgrammeStatus": "Deliverable approval procedure initiated",
+      "workProgrammeStatus": "Draft Review after PE",
+      "workProgrammeVersion": "V1.0.0",
       "approvalInitiated": "2026-07-20",
+      "approvalClosed": "2026-10-12",
       "workItemRef": "DEN/CYBER-EUS-0011",
       "workItemUrl": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74420",
       "publishedPdfUrl": "https://www.etsi.org/deliver/etsi_en/304600_304699/304631/01.00.00_20/en_304631v010000ev.pdf",
@@ -375,12 +417,14 @@
       "mandateItem": 32,
       "annexRef": "Annex III, Class I, point 17",
       "annexCategory": "Smart home products with security functionalities, including smart door locks, security cameras, baby monitoring systems and alarm systems",
-      "stage": "approval-procedure",
-      "stageLabel": "Approval procedure initiated",
+      "stage": "enquiry-closed",
+      "stageLabel": "Enquiry closed, before formal vote",
       "version": "V1.0.0",
       "versionDate": "2026-07-20",
-      "workProgrammeStatus": "Deliverable approval procedure initiated",
+      "workProgrammeStatus": "Draft Review after PE",
+      "workProgrammeVersion": "V1.0.0",
       "approvalInitiated": "2026-07-20",
+      "approvalClosed": "2026-10-12",
       "workItemRef": "DEN/CYBER-EUS-0014",
       "workItemUrl": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74417",
       "publishedPdfUrl": "https://www.etsi.org/deliver/etsi_en/304600_304699/304632/01.00.00_20/en_304632v010000ev.pdf",
@@ -398,12 +442,14 @@
       "mandateItem": 33,
       "annexRef": "Annex III, Class I, point 18",
       "annexCategory": "Internet connected toys covered by Directive 2009/48/EC that have social interactive features (e.g. speaking or filming) or that have location tracking features",
-      "stage": "approval-procedure",
-      "stageLabel": "Approval procedure initiated",
+      "stage": "enquiry-closed",
+      "stageLabel": "Enquiry closed, before formal vote",
       "version": "V1.0.0",
       "versionDate": "2026-07-20",
-      "workProgrammeStatus": "Deliverable approval procedure initiated",
+      "workProgrammeStatus": "Draft Review after PE",
+      "workProgrammeVersion": "V1.0.0",
       "approvalInitiated": "2026-07-20",
+      "approvalClosed": "2026-10-12",
       "workItemRef": "DEN/CYBER-EUS-004",
       "workItemUrl": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74418",
       "publishedPdfUrl": "https://www.etsi.org/deliver/etsi_en/304600_304699/304633/01.00.00_20/en_304633v010000ev.pdf",
@@ -421,12 +467,14 @@
       "mandateItem": 34,
       "annexRef": "Annex III, Class I, point 19",
       "annexCategory": "Personal wearable products worn or placed on a human body with a health monitoring purpose (outside Regulation (EU) 2017/745 or 2017/746), or personal wearable products intended for use by and for children",
-      "stage": "final-draft",
-      "stageLabel": "Final draft",
+      "stage": "enquiry-closed",
+      "stageLabel": "Enquiry closed, before formal vote",
       "version": "V1.0.0",
       "versionDate": "2026-07-23",
-      "workProgrammeStatus": "EC assessment before EV requested",
-      "approvalInitiated": null,
+      "workProgrammeStatus": "Draft Review after PE",
+      "workProgrammeVersion": "V1.0.0",
+      "approvalInitiated": "2026-07-23",
+      "approvalClosed": "2026-10-15",
       "workItemRef": "DEN/CYBER-EUS-003",
       "workItemUrl": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74419",
       "publishedPdfUrl": "https://www.etsi.org/deliver/etsi_en/304600_304699/304634/01.00.00_20/en_304634v010000ev.pdf",
@@ -444,12 +492,14 @@
       "mandateItem": 35,
       "annexRef": "Annex III, Class II, point 1",
       "annexCategory": "Hypervisors and container runtime systems that support virtualised execution of operating systems and similar environments",
-      "stage": "final-draft",
-      "stageLabel": "Final draft",
+      "stage": "enquiry-closed",
+      "stageLabel": "Enquiry closed, before formal vote",
       "version": "V1.0.1",
       "versionDate": "2026-06-25",
-      "workProgrammeStatus": "EC assessment before EV received",
-      "approvalInitiated": null,
+      "workProgrammeStatus": "Draft Review after PE",
+      "workProgrammeVersion": "V1.0.11",
+      "approvalInitiated": "2026-06-25",
+      "approvalClosed": "2026-09-16",
       "workItemRef": "DEN/CYBER-EUS-0016",
       "workItemUrl": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74858",
       "publishedPdfUrl": "https://www.etsi.org/deliver/etsi_en/304600_304699/304635/01.00.01_20/en_304635v010001ev.pdf",
@@ -467,12 +517,14 @@
       "mandateItem": 36,
       "annexRef": "Annex III, Class II, point 2",
       "annexCategory": "Firewalls, intrusion detection and prevention systems",
-      "stage": "final-draft",
-      "stageLabel": "Final draft",
+      "stage": "enquiry-closed",
+      "stageLabel": "Enquiry closed, before formal vote",
       "version": "V1.0.0",
       "versionDate": "2026-07-13",
-      "workProgrammeStatus": "EC assessment before EV received",
-      "approvalInitiated": null,
+      "workProgrammeStatus": "EC assessment before WNV requested",
+      "workProgrammeVersion": "V1.0.1",
+      "approvalInitiated": "2026-07-13",
+      "approvalClosed": "2026-10-05",
       "workItemRef": "DEN/CYBER-EUS-0020",
       "workItemUrl": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74859",
       "publishedPdfUrl": "https://www.etsi.org/deliver/etsi_en/304600_304699/304636/01.00.00_20/en_304636v010000ev.pdf",
@@ -481,10 +533,10 @@
       "officialJournalCitedAt": null,
       "confersPresumptionOfConformity": false,
       "parallelStandard": {
-        "code": "prEN 50770-1",
+        "code": "prEN 50770-1-1",
         "body": "CENELEC CLC/TC 65X WG 3",
         "track": "ot",
-        "stage": "Drafting"
+        "stage": "Under approval"
       }
     },
     {
@@ -500,7 +552,9 @@
       "version": null,
       "versionDate": null,
       "workProgrammeStatus": "Early draft",
+      "workProgrammeVersion": "V0.0.16",
       "approvalInitiated": null,
+      "approvalClosed": null,
       "workItemRef": "DEN/CYBER-EUS-0019",
       "workItemUrl": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74965",
       "publishedPdfUrl": null,
@@ -518,10 +572,10 @@
       "etsiDeliverable": null,
       "alternatives": [
         {
-          "code": "Number not yet allocated",
+          "code": "prEN 40000-10",
           "body": "CEN/TC 224 WG 17",
           "track": "identity",
-          "stage": "Drafting",
+          "stage": "Under approval",
           "note": "Identity management and privileged access management is drafted by the cards and security devices committee, not ETSI."
         }
       ]
@@ -532,10 +586,10 @@
       "etsiDeliverable": null,
       "alternatives": [
         {
-          "code": "prEN 50765",
+          "code": "prEN 40000-3-1",
           "body": "CENELEC CLC/TC 47X",
           "track": "semiconductor",
-          "stage": "Public enquiry",
+          "stage": "Under approval",
           "note": "Microprocessors with security-related functionalities are covered by the semiconductor committee."
         }
       ]
@@ -546,10 +600,10 @@
       "etsiDeliverable": null,
       "alternatives": [
         {
-          "code": "prEN 50765",
+          "code": "prEN 40000-3-1",
           "body": "CENELEC CLC/TC 47X",
           "track": "semiconductor",
-          "stage": "Public enquiry",
+          "stage": "Under approval",
           "note": "Microcontrollers with security-related functionalities share the deliverable with microprocessors."
         }
       ]
@@ -560,11 +614,11 @@
       "etsiDeliverable": null,
       "alternatives": [
         {
-          "code": "prEN 50765",
+          "code": "prEN 40000-3-4",
           "body": "CENELEC CLC/TC 47X",
           "track": "semiconductor",
-          "stage": "Public enquiry",
-          "note": "ASICs and FPGAs with security-related functionalities sit in the same semiconductor programme."
+          "stage": "Under approval",
+          "note": "ASICs and FPGAs with security-related functionalities have their own deliverable in the semiconductor programme."
         }
       ]
     },
@@ -574,10 +628,10 @@
       "etsiDeliverable": null,
       "alternatives": [
         {
-          "code": "prEN 50766",
+          "code": "prEN 40000-3-2",
           "body": "CENELEC CLC/TC 47X",
           "track": "semiconductor",
-          "stage": "Public enquiry",
+          "stage": "Under approval",
           "note": "Tamper-resistant microprocessors have their own deliverable, separate from the general semiconductor one."
         }
       ]
@@ -588,10 +642,10 @@
       "etsiDeliverable": null,
       "alternatives": [
         {
-          "code": "prEN 50766",
+          "code": "prEN 40000-3-2",
           "body": "CENELEC CLC/TC 47X",
           "track": "semiconductor",
-          "stage": "Public enquiry",
+          "stage": "Under approval",
           "note": "Tamper-resistant microcontrollers share the deliverable with tamper-resistant microprocessors."
         }
       ]
@@ -602,10 +656,10 @@
       "etsiDeliverable": null,
       "alternatives": [
         {
-          "code": "Number not yet allocated",
+          "code": "prEN 40000-11",
           "body": "CEN/TC 224 WG 17",
           "track": "smartcard",
-          "stage": "Drafting",
+          "stage": "Under approval",
           "note": "Hardware devices with security boxes are a critical product under Annex IV and are drafted by the cards and security devices committee."
         }
       ]
@@ -616,7 +670,7 @@
       "etsiDeliverable": null,
       "alternatives": [
         {
-          "code": "Number not yet allocated",
+          "code": "prEN 40000-9-1",
           "body": "CEN-CLC/JTC 13 WG 6",
           "track": "metering",
           "stage": "Drafting",
@@ -630,20 +684,189 @@
       "etsiDeliverable": null,
       "alternatives": [
         {
-          "code": "prEN 50764",
+          "code": "prEN 40000-3-3",
           "body": "CENELEC CLC/TC 47X",
           "track": "smartcard",
-          "stage": "Public enquiry",
+          "stage": "Under approval",
           "note": "Platforms of smartcards and similar devices including secure elements are a critical product under Annex IV."
         },
         {
-          "code": "prEN 18330",
+          "code": "prEN 40000-3-5",
           "body": "CEN/TC 224 WG 17",
           "track": "smartcard",
-          "stage": "Public enquiry",
+          "stage": "Under approval",
           "note": "Covers the application layer for smartcards and similar devices, alongside the platform deliverable."
         }
       ]
+    }
+  ],
+  "cenCenelecDrafts": [
+    {
+      "code": "prEN 40000-3-1",
+      "covers": "Microprocessors and microcontrollers",
+      "group": "Chips and smartcards",
+      "annexRefs": [
+        "Annex III, Class I, point 13",
+        "Annex III, Class I, point 14"
+      ],
+      "status": "approval",
+      "latestStageDate": "2026-04-10",
+      "projectRecordUrl": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:80923,25&cs=1BE07E7766E803B7642999CE50FBA4C77"
+    },
+    {
+      "code": "prEN 40000-3-2",
+      "covers": "Tamper-resistant chips",
+      "group": "Chips and smartcards",
+      "annexRefs": [
+        "Annex III, Class II, point 3",
+        "Annex III, Class II, point 4"
+      ],
+      "status": "approval",
+      "latestStageDate": "2026-04-10",
+      "projectRecordUrl": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:80924,25&cs=1A4362DE1EF66B841BD1863326AB5EE79"
+    },
+    {
+      "code": "prEN 40000-3-3",
+      "covers": "Smartcard platforms and secure elements",
+      "group": "Chips and smartcards",
+      "annexRefs": [
+        "Annex IV, point 3"
+      ],
+      "status": "approval",
+      "latestStageDate": "2026-04-10",
+      "projectRecordUrl": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:80922,25&cs=122828396F4D1FB64DC73578C02E69C47"
+    },
+    {
+      "code": "prEN 40000-3-4",
+      "covers": "ASICs and FPGAs",
+      "group": "Chips and smartcards",
+      "annexRefs": [
+        "Annex III, Class I, point 15"
+      ],
+      "status": "approval",
+      "latestStageDate": "2026-12-18",
+      "projectRecordUrl": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:82281,25&cs=1D7E3770D00EFD31481EA8824DEA044C0"
+    },
+    {
+      "code": "prEN 40000-3-5",
+      "covers": "Smartcard application layer",
+      "group": "Chips and smartcards",
+      "annexRefs": [
+        "Annex IV, point 3"
+      ],
+      "status": "approval",
+      "latestStageDate": "2026-04-09",
+      "projectRecordUrl": "https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT,FSP_LANG_ID:82146,25&cs=1E0A2729381582B893FB6420C085CA5C9"
+    },
+    {
+      "code": "prEN 40000-10",
+      "covers": "Identity and privileged access management",
+      "group": "Identity, security boxes and metering",
+      "annexRefs": [
+        "Annex III, Class I, point 1"
+      ],
+      "status": "approval",
+      "latestStageDate": "2026-08-13",
+      "projectRecordUrl": "https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT,FSP_LANG_ID:82625,25&cs=18CD440E618B2A3F433698A3151057EDE"
+    },
+    {
+      "code": "prEN 40000-11",
+      "covers": "Hardware devices with security boxes",
+      "group": "Identity, security boxes and metering",
+      "annexRefs": [
+        "Annex IV, point 1"
+      ],
+      "status": "approval",
+      "latestStageDate": "2026-08-13",
+      "projectRecordUrl": "https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT,FSP_LANG_ID:82626,25&cs=1BA8AF15840EBEE89339B658BAD10283B"
+    },
+    {
+      "code": "prEN 40000-9-1",
+      "covers": "Smart meter gateways",
+      "group": "Identity, security boxes and metering",
+      "annexRefs": [
+        "Annex IV, point 2"
+      ],
+      "status": "drafting",
+      "latestStageDate": "2026-03-09",
+      "projectRecordUrl": "https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT,FSP_LANG_ID:82350,25&cs=17FDA1F2F1BC1029EEFB5DEE59526A424"
+    },
+    {
+      "code": "prEN 50770-1-1",
+      "covers": "Firewalls",
+      "group": "Industrial products",
+      "annexRefs": [
+        "Annex III, Class II, point 2"
+      ],
+      "status": "approval",
+      "latestStageDate": "2026-12-10",
+      "projectRecordUrl": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81649,25&cs=13322EAD4BB9270452A937D8259179562"
+    },
+    {
+      "code": "prEN 50770-1-2",
+      "covers": "Intrusion detection and prevention",
+      "group": "Industrial products",
+      "annexRefs": [
+        "Annex III, Class II, point 2"
+      ],
+      "status": "drafting",
+      "latestStageDate": "2026-10-14",
+      "projectRecordUrl": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:85094,25&cs=1F1947C8403E84EEB5096C76363C56737"
+    },
+    {
+      "code": "prEN 50770-2",
+      "covers": "Network management systems",
+      "group": "Industrial products",
+      "annexRefs": [
+        "Annex III, Class I, point 6"
+      ],
+      "status": "drafting",
+      "latestStageDate": "2026-12-21",
+      "projectRecordUrl": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81650,25&cs=104E404C05717FFC5BCCAD860A2799EC6"
+    },
+    {
+      "code": "prEN 50770-3",
+      "covers": "Network interfaces",
+      "group": "Industrial products",
+      "annexRefs": [
+        "Annex III, Class I, point 10"
+      ],
+      "status": "drafting",
+      "latestStageDate": "2026-12-21",
+      "projectRecordUrl": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81651,25&cs=1837AABAB3786CCFE6D25A2AB9BB4C78D"
+    },
+    {
+      "code": "prEN 50770-4",
+      "covers": "VPN products",
+      "group": "Industrial products",
+      "annexRefs": [
+        "Annex III, Class I, point 5"
+      ],
+      "status": "drafting",
+      "latestStageDate": "2026-12-21",
+      "projectRecordUrl": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81652,25&cs=17583FCAF37D99F9A7028E7956E422300"
+    },
+    {
+      "code": "prEN 50770-5",
+      "covers": "Routers, modems and switches",
+      "group": "Industrial products",
+      "annexRefs": [
+        "Annex III, Class I, point 12"
+      ],
+      "status": "drafting",
+      "latestStageDate": "2025-10-21",
+      "projectRecordUrl": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81653,25&cs=1942B619B9CF8CEF79834DF9A4E0D3234"
+    },
+    {
+      "code": "prEN 50770-6",
+      "covers": "SIEM systems",
+      "group": "Industrial products",
+      "annexRefs": [
+        "Annex III, Class I, point 7"
+      ],
+      "status": "drafting",
+      "latestStageDate": "2025-10-21",
+      "projectRecordUrl": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81654,25&cs=1D9131DB1242FEC8D93BF297195E8A2A0"
     }
   ]
 }
